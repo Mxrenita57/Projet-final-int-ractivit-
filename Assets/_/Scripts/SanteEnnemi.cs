@@ -4,6 +4,7 @@ using System.Collections;
 
 public class SanteEnnemi : MonoBehaviour
 {
+    public MinuteurBombe minuteur;
     public int vieMaximale = 100;
     private int vieActuelle = 8;
 
@@ -71,7 +72,13 @@ public class SanteEnnemi : MonoBehaviour
         panneauDialogue.SetActive(false);
     }
 
+
     // Déclenche l'animation Die
+    if (minuteur != null)
+    {
+        minuteur.DemarrerMinuteur();
+    }
+
     Destroy(gameObject);
 }
 }

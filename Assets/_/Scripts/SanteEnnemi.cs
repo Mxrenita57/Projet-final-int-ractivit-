@@ -70,31 +70,56 @@ if (anim != null)
 }
 
         if (panneauDialogue != null && texteDialogue != null)
-        {
-            panneauDialogue.SetActive(true);
+{
+    panneauDialogue.SetActive(true);
 
-            texteDialogue.text = "Argh... Tu m'as eu! Mais il est déjà trop tard! Mon boss avait prévu que quelqu'un tenterait de saboter son plan. J'ai donc programmé un mécanisme de sécurité... Dans 60 secondes, la bombe explosera! AHAHAHAHA! Tu penses que tu peux l'arrêter ? Écoute bien: Du plus chaud au plus froid... C'est tout ce que je peux dire!";
-        }
+    texteDialogue.text =
+        "Argh... Tu m'as eu! Mais il est déjà trop tard! " +
+        "Mon boss avait prévu que quelqu'un tenterait de saboter son plan.";
+}
 
         StartCoroutine(DisparaitreApresDialogue());
     }
 
     private IEnumerator DisparaitreApresDialogue()
 {
-    yield return new WaitForSeconds(10f);
+    // Partie 1 : attendre 4 secondes
+    yield return new WaitForSeconds(4f);
 
+    if (texteDialogue != null)
+    {
+        texteDialogue.text =
+            "J'ai donc programmé un mécanisme de sécurité... " +
+            "Dans 60 secondes, la bombe explosera! AHAHAHAHA! " +
+            "Tu penses que tu peux l'arrêter ?";
+    }
+
+    // Partie 2 : attendre 4 secondes
+    yield return new WaitForSeconds(4f);
+
+    if (texteDialogue != null)
+    {
+        texteDialogue.text =
+            "Écoute bien : du plus chaud au plus froid... " +
+            "C'est tout ce que je peux dire!";
+    }
+
+    // Partie 3 : attendre 4 secondes
+    yield return new WaitForSeconds(4f);
+
+    // Faire disparaître le dialogue
     if (panneauDialogue != null)
     {
         panneauDialogue.SetActive(false);
     }
 
-
-    // Déclenche l'animation Die
+    // Démarrer le compte à rebours
     if (minuteur != null)
     {
         minuteur.DemarrerMinuteur();
     }
 
+    // Faire disparaître l'ennemi
     Destroy(gameObject);
 }
 }

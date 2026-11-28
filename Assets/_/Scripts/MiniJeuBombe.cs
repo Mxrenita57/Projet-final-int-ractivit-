@@ -92,17 +92,20 @@ public class MiniJeuBombe : MonoBehaviour
     }
 
     private void Reussite()
+{
+    ProgressionJeu.ObtenirAnalyseur();
+
+    texteResultat.text =
+        "BRAVO ! Tu as désamorcé la bombe ! " +
+        "Nouvel équipement obtenu : Analyseur électrique !";
+
+    if (minuteur != null)
     {
-        texteResultat.text =
-            "BRAVO ! Tu as réussi à désamorcer la bombe !";
-
-        if (minuteur != null)
-        {
-            minuteur.ArreterMinuteur();
-        }
-
-        StartCoroutine(ChargerSceneSuivante());
+        minuteur.ArreterMinuteur();
     }
+
+    StartCoroutine(ChargerSceneSuivante());
+}
 
     private void Echec()
     {

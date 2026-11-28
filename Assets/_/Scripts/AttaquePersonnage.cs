@@ -12,8 +12,7 @@ private float prochaineAttaque = 0f;
     {
         if (UnityEngine.InputSystem.Keyboard.current != null &&
     UnityEngine.InputSystem.Keyboard.current.fKey.wasPressedThisFrame &&
-    Time.time >= prochaineAttaque)
-{
+    Time.time >= prochaineAttaque){
     Attaquer();
     prochaineAttaque = Time.time + delaiEntreAttaques;
 }
@@ -25,14 +24,14 @@ private float prochaineAttaque = 0f;
 
         if (Physics.Raycast(cameraJoueur.transform.position,
             cameraJoueur.transform.forward,
-            out hit, porteeAttaque))
-        {
+            out hit, porteeAttaque)){
+                
             SanteEnnemi ennemi = hit.collider.GetComponentInParent<SanteEnnemi>();
 
-if (ennemi != null)
-{
-    ennemi.RecevoirDegats(degats);
-}
+            if (ennemi != null)
+            {
+                ennemi.RecevoirDegats(degats);
+            }
         }
     }
 }

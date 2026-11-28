@@ -6738,7 +6738,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &64599454
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6775,6 +6775,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MiniJeuBombe
   texteResultat: {fileID: 1664400457}
+  boutonRouge: {fileID: 1562415678}
+  boutonJaune: {fileID: 1080287348}
+  boutonBleu: {fileID: 510165444}
+  minuteur: {fileID: 1501151743}
+  sceneSuivante: "Sc\xE8ne02"
 --- !u!114 &64599456
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39067,6 +39072,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.26, y: 0.08, z: 0.15}
   m_Center: {x: -0.03, y: 0.05, z: 0.04}
+--- !u!114 &1482340380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1482340377}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a559be93ff4863e4eaee6a6833621df4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionBombe
+  panneauBombe: {fileID: 64599453}
+  joueur: {fileID: 3816146525441733452}
+  distanceInteraction: 3
 --- !u!1 &1483964661
 GameObject:
   m_ObjectHideFlags: 0
@@ -39774,6 +39794,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MinuteurBombe
   texteMinuteur: {fileID: 1442552927}
+  barreViePersonnage: {fileID: 1779333150}
   tempsInitial: 60
 --- !u!4 &1501151744
 Transform:
@@ -45048,6 +45069,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6aee28776ce92dd4c8362468d03e6a13, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SanteEnnemi
+  minuteur: {fileID: 1501151743}
   vieMaximale: 100
   panneauDialogue: {fileID: 394710119}
   texteDialogue: {fileID: 1584877031}
@@ -52951,6 +52973,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c3e9514b4c12a17418647d8745f9deb1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1482340379}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c3e9514b4c12a17418647d8745f9deb1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1482340380}
   m_SourcePrefab: {fileID: 100100000, guid: c3e9514b4c12a17418647d8745f9deb1, type: 3}
 --- !u!1 &1970222953
 GameObject:

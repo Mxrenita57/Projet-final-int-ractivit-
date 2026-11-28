@@ -6,16 +6,23 @@ using UnityEngine.SceneManagement;
 public class MinuteurBombe : MonoBehaviour
 {
     public TMP_Text texteMinuteur;
+    public GameObject barreViePersonnage;
     public float tempsInitial = 60f;
 
     private float tempsRestant;
     private bool actif = false;
 
     void Start()
+{
+    tempsRestant = tempsInitial;
+
+    if (texteMinuteur != null)
     {
-        tempsRestant = tempsInitial;
-        ActualiserAffichage();
+        texteMinuteur.gameObject.SetActive(false);
     }
+
+    ActualiserAffichage();
+}
 
     void Update()
     {
@@ -36,11 +43,22 @@ public class MinuteurBombe : MonoBehaviour
     }
 
     public void DemarrerMinuteur()
+{
+    tempsRestant = tempsInitial;
+    actif = true;
+
+    if (texteMinuteur != null)
     {
-        tempsRestant = tempsInitial;
-        actif = true;
-        ActualiserAffichage();
+        texteMinuteur.gameObject.SetActive(true);
     }
+
+    if (barreViePersonnage != null)
+    {
+        barreViePersonnage.SetActive(false);
+    }
+
+    ActualiserAffichage();
+}
 
     private void ActualiserAffichage()
     {

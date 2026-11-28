@@ -46,12 +46,28 @@ public class SanteEnnemi : MonoBehaviour
     {
         Debug.Log("L'ennemi est vaincu !");
 
-        NPCFollower poursuivant = GetComponent<NPCFollower>();
+       NPCFollower poursuivant = GetComponent<NPCFollower>();
 
-        if (poursuivant != null)
-        {
-            poursuivant.enabled = false;
-        }
+if (poursuivant != null)
+{
+    poursuivant.enabled = false;
+}
+
+UnityEngine.AI.NavMeshAgent agent =
+    GetComponent<UnityEngine.AI.NavMeshAgent>();
+
+if (agent != null)
+{
+    agent.isStopped = true;
+    agent.ResetPath();
+}
+
+Animator anim = GetComponent<Animator>();
+
+if (anim != null)
+{
+    anim.SetBool("Courir", false);
+}
 
         if (panneauDialogue != null && texteDialogue != null)
         {

@@ -1,47 +1,89 @@
 
+using System.Collections;
 using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MiniJeuBombe : MonoBehaviour
 {
+    [Header("Textes")]
     public TMP_Text texteResultat;
 
-    private int etape = 0;
+    [Header("Boutons")]
+    public Button boutonRouge;
+    public Button boutonJaune;
+    public Button boutonBleu;
+
+    [Header("Minuteur")]
+    public MinuteurBombe minuteur;
+
+    [Header("Scène suivante")]
+    public string sceneSuivante = "Scène02";
+
+    private int nombreCablesSelectionnes = 0;
+
+    private string premierCable = "";
+    private string deuxiemeCable = "";
+    private string troisiemeCable = "";
+
+    private bool termine = false;
 
     public void ChoisirRouge()
     {
-        if (etape == 0)
-        {
-            etape++;
-            Afficher("Rouge : correct ! Choisis le jaune.");
-        }
-        else
-        {
-            Echec();
-        }
+        SelectionnerCable("Rouge", boutonRouge);
     }
 
     public void ChoisirJaune()
     {
-        if (etape == 1)
-        {
-            etape++;
-            Afficher("Jaune : correct ! Choisis le bleu.");
-        }
-        else
-        {
-            Echec();
-        }
+        SelectionnerCable("Jaune", boutonJaune);
     }
 
     public void ChoisirBleu()
     {
-        if (etape == 2)
+        SelectionnerCable("Bleu", boutonBleu);
+    }
+
+    private void SelectionnerCable(string couleur, Button bouton)
+    {
+        if (termine || bouton == null || !bouton.gameObject.activeSelf)
+            return;
+
+        bouton.gameObject.SetActive(false);
+
+        nombreCablesSelectionnes++;
+
+        if (nombreCablesSelectionnes == 1)
         {
-            etape++;
-            Afficher("BRAVO ! La bombe est désamorcée !");
-            DesactiverBoutons();
+            premierCable = couleur;
+            texteResultat.text =
+                "Premier câble sélectionné : " + couleur;
+        }
+        else if (nombreCablesSelectionnes == 2)
+        {
+            deuxiemeCable = couleur;
+            texteResultat.text =
+                "Deuxième câble sélectionné : " + couleur;
+        }
+        else if (nombreCablesSelectionnes == 3)
+        {
+            troisiemeCable = couleur;
+            texteResultat.text =
+                "Troisième câble sélectionné : " + couleur;
+
+            VerifierCombinaison();
+        }
+    }
+
+    private void VerifierCombinaison()
+    {
+        termine = true;
+
+        if (premierCable == "Rouge" &&
+            deuxiemeCable == "Jaune" &&
+            troisiemeCable == "Bleu")
+        {
+            Reussite();
         }
         else
         {
@@ -49,24 +91,34 @@ public class MiniJeuBombe : MonoBehaviour
         }
     }
 
-    private void Afficher(string message)
+    private void Reussite()
     {
-        if (texteResultat != null)
-            texteResultat.text = message;
+        texteResultat.text =
+            "BRAVO ! Tu as réussi à désamorcer la bombe !";
+
+        if (minuteur != null)
+        {
+            minuteur.ArreterMinuteur();
+        }
+
+        StartCoroutine(ChargerSceneSuivante());
     }
 
     private void Echec()
     {
+        if (minuteur != null)
+        {
+            minuteur.ArreterMinuteur();
+        }
+
         SceneManager.LoadScene("Échec");
     }
 
-    private void DesactiverBoutons()
+    private IEnumerator ChargerSceneSuivante()
     {
-        foreach (UnityEngine.UI.Button bouton in
-                 GetComponentsInChildren<UnityEngine.UI.Button>())
-        {
-            bouton.interactable = false;
-        }
+        yield return new WaitForSeconds(3f);
+
+        SceneManager.LoadScene(sceneSuivante);
     }
 }
 

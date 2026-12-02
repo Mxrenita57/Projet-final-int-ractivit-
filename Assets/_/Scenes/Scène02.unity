@@ -2366,6 +2366,7 @@ GameObject:
   - component: {fileID: 43198535}
   - component: {fileID: 43198534}
   - component: {fileID: 43198533}
+  - component: {fileID: 43198536}
   m_Layer: 0
   m_Name: PanneauElectrique16
   m_TagString: Untagged
@@ -2469,6 +2470,27 @@ Transform:
   - {fileID: 446233286}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &43198536
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 43198532}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &43802189
 GameObject:
   m_ObjectHideFlags: 0
@@ -7591,6 +7613,7 @@ GameObject:
   - component: {fileID: 161969828}
   - component: {fileID: 161969827}
   - component: {fileID: 161969826}
+  - component: {fileID: 161969829}
   m_Layer: 0
   m_Name: PanneauElectrique10
   m_TagString: Untagged
@@ -7694,6 +7717,27 @@ Transform:
   - {fileID: 2102534684}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &161969829
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 161969825}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &162877470
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14452,6 +14496,7 @@ GameObject:
   - component: {fileID: 320564458}
   - component: {fileID: 320564457}
   - component: {fileID: 320564456}
+  - component: {fileID: 320564459}
   m_Layer: 0
   m_Name: PanneauElectrique08
   m_TagString: Untagged
@@ -14555,6 +14600,27 @@ Transform:
   - {fileID: 77095412}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &320564459
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320564455}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &321942350
 GameObject:
   m_ObjectHideFlags: 0
@@ -16855,6 +16921,7 @@ GameObject:
   - component: {fileID: 355220806}
   - component: {fileID: 355220805}
   - component: {fileID: 355220804}
+  - component: {fileID: 355220807}
   m_Layer: 0
   m_Name: PanneauElectrique05
   m_TagString: Untagged
@@ -16958,6 +17025,27 @@ Transform:
   - {fileID: 851360546}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &355220807
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 355220803}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &361106305
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17026,6 +17114,7 @@ GameObject:
   - component: {fileID: 362747019}
   - component: {fileID: 362747018}
   - component: {fileID: 362747017}
+  - component: {fileID: 362747020}
   m_Layer: 0
   m_Name: PanneauElectrique02
   m_TagString: Untagged
@@ -17045,7 +17134,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b7b137f189970247a30e9a4b038296d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
-  defectueux: 0
+  defectueux: 1
   voyant: {fileID: 628392803}
 --- !u!95 &362747018
 Animator:
@@ -17128,6 +17217,27 @@ Transform:
   - {fileID: 41065340}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &362747020
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 362747016}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &364291925
 GameObject:
   m_ObjectHideFlags: 0
@@ -23401,6 +23511,7 @@ GameObject:
   - component: {fileID: 462405461}
   - component: {fileID: 462405460}
   - component: {fileID: 462405459}
+  - component: {fileID: 462405462}
   m_Layer: 0
   m_Name: PanneauElectrique13
   m_TagString: Untagged
@@ -23504,6 +23615,27 @@ Transform:
   - {fileID: 2069962150}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &462405462
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 462405458}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &463178442
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27347,6 +27479,7 @@ GameObject:
   - component: {fileID: 545803894}
   - component: {fileID: 545803893}
   - component: {fileID: 545803892}
+  - component: {fileID: 545803895}
   m_Layer: 0
   m_Name: PanneauElectrique17
   m_TagString: Untagged
@@ -27450,6 +27583,27 @@ Transform:
   - {fileID: 385691189}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &545803895
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 545803891}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &547190325
 GameObject:
   m_ObjectHideFlags: 0
@@ -31172,6 +31326,7 @@ GameObject:
   - component: {fileID: 621219769}
   - component: {fileID: 621219768}
   - component: {fileID: 621219767}
+  - component: {fileID: 621219770}
   m_Layer: 0
   m_Name: PanneauElectrique04
   m_TagString: Untagged
@@ -31275,6 +31430,27 @@ Transform:
   - {fileID: 720857478}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &621219770
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 621219766}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &621396310
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -44950,6 +45126,7 @@ GameObject:
   - component: {fileID: 871730993}
   - component: {fileID: 871730992}
   - component: {fileID: 871730991}
+  - component: {fileID: 871730994}
   m_Layer: 0
   m_Name: PanneauElectrique20
   m_TagString: Untagged
@@ -45002,7 +45179,7 @@ Transform:
   m_GameObject: {fileID: 871730990}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5, y: -0.5, z: 0.5, w: 0.5}
-  m_LocalPosition: {x: -5.5741005, y: 1.3354702, z: 64.714386}
+  m_LocalPosition: {x: -5.5741005, y: 1.3354702, z: 76.714386}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -45053,6 +45230,27 @@ Transform:
   - {fileID: 2015785563}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &871730994
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 871730990}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &872038820
 GameObject:
   m_ObjectHideFlags: 0
@@ -45420,6 +45618,7 @@ GameObject:
   - component: {fileID: 884852735}
   - component: {fileID: 884852734}
   - component: {fileID: 884852733}
+  - component: {fileID: 884852736}
   m_Layer: 0
   m_Name: PanneauElectrique18
   m_TagString: Untagged
@@ -45523,6 +45722,27 @@ Transform:
   - {fileID: 1158408174}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &884852736
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884852732}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &885889996
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49984,6 +50204,7 @@ GameObject:
   - component: {fileID: 986941196}
   - component: {fileID: 986941195}
   - component: {fileID: 986941194}
+  - component: {fileID: 986941197}
   m_Layer: 0
   m_Name: PanneauElectrique09
   m_TagString: Untagged
@@ -50087,6 +50308,27 @@ Transform:
   - {fileID: 1028798410}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &986941197
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986941193}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &990196501
 GameObject:
   m_ObjectHideFlags: 0
@@ -59436,6 +59678,7 @@ GameObject:
   - component: {fileID: 1154599615}
   - component: {fileID: 1154599614}
   - component: {fileID: 1154599613}
+  - component: {fileID: 1154599616}
   m_Layer: 0
   m_Name: PanneauElectrique07
   m_TagString: Untagged
@@ -59539,6 +59782,27 @@ Transform:
   - {fileID: 1652435628}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &1154599616
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1154599612}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &1155579677
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -61148,6 +61412,7 @@ GameObject:
   - component: {fileID: 1176074884}
   - component: {fileID: 1176074883}
   - component: {fileID: 1176074882}
+  - component: {fileID: 1176074885}
   m_Layer: 0
   m_Name: PanneauElectrique19
   m_TagString: Untagged
@@ -61251,6 +61516,27 @@ Transform:
   - {fileID: 1971995585}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &1176074885
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1176074881}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &1176866479
 GameObject:
   m_ObjectHideFlags: 0
@@ -76923,6 +77209,7 @@ GameObject:
   - component: {fileID: 1425214122}
   - component: {fileID: 1425214121}
   - component: {fileID: 1425214120}
+  - component: {fileID: 1425214123}
   m_Layer: 0
   m_Name: PanneauElectrique06
   m_TagString: Untagged
@@ -77026,6 +77313,27 @@ Transform:
   - {fileID: 614392499}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &1425214123
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425214119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &1427296634
 GameObject:
   m_ObjectHideFlags: 0
@@ -88127,6 +88435,7 @@ GameObject:
   - component: {fileID: 1638784810}
   - component: {fileID: 1638784809}
   - component: {fileID: 1638784808}
+  - component: {fileID: 1638784811}
   m_Layer: 0
   m_Name: PanneauElectrique03
   m_TagString: Untagged
@@ -88230,6 +88539,27 @@ Transform:
   - {fileID: 937115339}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &1638784811
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1638784807}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &1642730166
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -97585,6 +97915,7 @@ GameObject:
   - component: {fileID: 1805861178}
   - component: {fileID: 1805861177}
   - component: {fileID: 1805861176}
+  - component: {fileID: 1805861179}
   m_Layer: 0
   m_Name: PanneauElectrique15
   m_TagString: Untagged
@@ -97688,6 +98019,27 @@ Transform:
   - {fileID: 68474772}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &1805861179
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1805861175}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &1806767889
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -105160,6 +105512,7 @@ GameObject:
   - component: {fileID: 1947587422}
   - component: {fileID: 1947587421}
   - component: {fileID: 1947587420}
+  - component: {fileID: 1947587423}
   m_Layer: 0
   m_Name: PanneauElectrique12
   m_TagString: Untagged
@@ -105263,6 +105616,27 @@ Transform:
   - {fileID: 1501090415}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &1947587423
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1947587419}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &1947955392
 GameObject:
   m_ObjectHideFlags: 0
@@ -106639,6 +107013,7 @@ GameObject:
   - component: {fileID: 1970939563}
   - component: {fileID: 1970939562}
   - component: {fileID: 1970939561}
+  - component: {fileID: 1970939564}
   m_Layer: 0
   m_Name: PanneauElectrique14
   m_TagString: Untagged
@@ -106742,6 +107117,27 @@ Transform:
   - {fileID: 1439856029}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &1970939564
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1970939560}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &1971995584
 GameObject:
   m_ObjectHideFlags: 0
@@ -108323,6 +108719,7 @@ GameObject:
   - component: {fileID: 2004651372}
   - component: {fileID: 2004651371}
   - component: {fileID: 2004651370}
+  - component: {fileID: 2004651373}
   m_Layer: 0
   m_Name: PanneauElectrique11
   m_TagString: Untagged
@@ -108426,6 +108823,27 @@ Transform:
   - {fileID: 904725183}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: -90, z: 0}
+--- !u!65 &2004651373
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2004651369}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1001 &2005161875
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -118517,6 +118935,7 @@ GameObject:
   - component: {fileID: 6984056988708832728}
   - component: {fileID: 1037614699359217826}
   - component: {fileID: 6984056988708832729}
+  - component: {fileID: 6984056988708832730}
   m_Layer: 0
   m_Name: PanneauElectrique01
   m_TagString: Untagged
@@ -119023,6 +119442,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 1
   voyant: {fileID: 6884629301836295352}
+--- !u!65 &6984056988708832730
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6248466354056591307}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.49, z: 1.74}
+  m_Center: {x: -0.28, y: 0.1, z: 0}
 --- !u!1 &7028042576039349337
 GameObject:
   m_ObjectHideFlags: 0

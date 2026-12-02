@@ -94,6 +94,7 @@ public class MiniJeuBombe : MonoBehaviour
     private void Reussite()
 {
     ProgressionJeu.ObtenirAnalyseur();
+    Debug.Log("RÉCOMPENSE ATTRIBUÉE : " + ProgressionJeu.analyseurObtenu);
 
     texteResultat.text =
         "BRAVO ! Tu as désamorcé la bombe ! " +

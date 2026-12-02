@@ -14,29 +14,39 @@ public class AnalyseurElectrique : MonoBehaviour
     [Header("Message à l'écran")]
     public TMP_Text messageAnalyseur;
 
-    private void Update()
-{
-    if (Keyboard.current == null)
-        return;
-
-    if (Keyboard.current.qKey.wasPressedThisFrame)
+    private void Start()
     {
-        Debug.Log("TOUCHE Q DÉTECTÉE !");
-
-        Debug.Log("Analyseur obtenu : " + ProgressionJeu.analyseurObtenu);
-
-        if (!ProgressionJeu.analyseurObtenu)
-        {
-            Debug.Log("ERREUR : L'analyseur n'a pas été obtenu.");
-            return;
-        }
-
-        ScannerDevantJoueur();
+        Debug.Log("ARRIVÉE AU MÉTRO : Analyseur obtenu = "
+            + ProgressionJeu.analyseurObtenu);
     }
-}
+
+    private void Update()
+    {
+        if (Keyboard.current == null)
+            return;
+
+        if (Keyboard.current.qKey.wasPressedThisFrame)
+        {
+            Debug.Log("TOUCHE Q DÉTECTÉE !");
+
+            if (!ProgressionJeu.analyseurObtenu)
+            {
+                Debug.Log("ERREUR : Analyseur non obtenu.");
+                return;
+            }
+
+            ScannerDevantJoueur();
+        }
+    }
 
     private void ScannerDevantJoueur()
     {
+        if (cameraJoueur == null)
+        {
+            Debug.LogError("ERREUR : Aucune caméra assignée !");
+            return;
+        }
+
         Ray rayon = cameraJoueur.ViewportPointToRay(
             new Vector3(0.5f, 0.5f, 0f)
         );
@@ -45,6 +55,8 @@ public class AnalyseurElectrique : MonoBehaviour
 
         if (Physics.Raycast(rayon, out impact, distanceScan))
         {
+            Debug.Log("OBJET TOUCHÉ : " + impact.collider.name);
+
             PanelElectrique panneau =
                 impact.collider.GetComponentInParent<PanelElectrique>();
 
@@ -54,27 +66,26 @@ public class AnalyseurElectrique : MonoBehaviour
 
                 if (messageAnalyseur != null)
                 {
-                    if (panneau.defectueux)
-                    {
-                        messageAnalyseur.text =
-                            "ANOMALIE DÉTECTÉE !";
-                    }
-                    else
-                    {
-                        messageAnalyseur.text =
-                            "Aucune anomalie détectée.";
-                    }
+                    messageAnalyseur.text = panneau.defectueux
+                        ? "ANOMALIE DÉTECTÉE !"
+                        : "Aucune anomalie détectée.";
                 }
 
                 return;
             }
+
+            Debug.Log("Cet objet n'a pas de PanelElectrique.");
+        }
+        else
+        {
+            Debug.Log("Le rayon ne touche aucun objet.");
         }
 
         if (messageAnalyseur != null)
         {
-            messageAnalyseur.text =
-                "Aucun panneau détecté.";
+            messageAnalyseur.text = "Aucun panneau détecté.";
         }
     }
 }
+
 

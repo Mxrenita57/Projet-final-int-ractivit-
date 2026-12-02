@@ -15,18 +15,25 @@ public class AnalyseurElectrique : MonoBehaviour
     public TMP_Text messageAnalyseur;
 
     private void Update()
+{
+    if (Keyboard.current == null)
+        return;
+
+    if (Keyboard.current.qKey.wasPressedThisFrame)
     {
+        Debug.Log("TOUCHE Q DÉTECTÉE !");
+
+        Debug.Log("Analyseur obtenu : " + ProgressionJeu.analyseurObtenu);
+
         if (!ProgressionJeu.analyseurObtenu)
-            return;
-
-        if (Keyboard.current == null)
-            return;
-
-        if (Keyboard.current.qKey.wasPressedThisFrame)
         {
-            ScannerDevantJoueur();
+            Debug.Log("ERREUR : L'analyseur n'a pas été obtenu.");
+            return;
         }
+
+        ScannerDevantJoueur();
     }
+}
 
     private void ScannerDevantJoueur()
     {

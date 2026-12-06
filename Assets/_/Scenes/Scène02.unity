@@ -2387,7 +2387,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &43198534
 Animator:
   serializedVersion: 7
@@ -7634,7 +7636,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &161969827
 Animator:
   serializedVersion: 7
@@ -12481,6 +12485,8 @@ GameObject:
   - component: {fileID: 279401038}
   - component: {fileID: 279401040}
   - component: {fileID: 279401039}
+  - component: {fileID: 279401042}
+  - component: {fileID: 279401041}
   m_Layer: 0
   m_Name: Knob001
   m_TagString: Untagged
@@ -12560,6 +12566,43 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 279401037}
   m_Mesh: {fileID: -5018585574976106752, guid: e35379fad6334164186a552d0738df36, type: 3}
+--- !u!114 &279401041
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 279401037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
+  positionOFF: {x: 0, y: 0, z: 0}
+  positionON: {x: 0, y: 0, z: 0}
+  estON: 0
+  gestionnaire: {fileID: 0}
+--- !u!65 &279401042
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 279401037}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.07005891, y: 0.038744647, z: 0.034742318}
+  m_Center: {x: 0, y: 0, z: -0.00279822}
 --- !u!1 &281339307
 GameObject:
   m_ObjectHideFlags: 0
@@ -14517,7 +14560,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &320564457
 Animator:
   serializedVersion: 7
@@ -16942,7 +16987,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &355220805
 Animator:
   serializedVersion: 7
@@ -17115,8 +17162,9 @@ GameObject:
   - component: {fileID: 362747018}
   - component: {fileID: 362747017}
   - component: {fileID: 362747020}
+  - component: {fileID: 362747021}
   m_Layer: 0
-  m_Name: PanneauElectrique02
+  m_Name: PanneauDefectueux02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17135,7 +17183,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 1
+  repare: 0
   voyant: {fileID: 628392803}
+  miniJeu: {fileID: 0}
 --- !u!95 &362747018
 Animator:
   serializedVersion: 7
@@ -17238,6 +17288,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.06, y: 0.49, z: 1.74}
   m_Center: {x: -0.28, y: 0.1, z: 0}
+--- !u!114 &362747021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 362747016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59b9e6896eb05044dbc772001f12eb95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MiniJeuInterrupteurs
+  cameraJoueur: {fileID: 2124563788}
+  panneau: {fileID: 362747017}
+  interrupteurs:
+  - {fileID: 736903677}
+  - {fileID: 279401041}
+  - {fileID: 1856554189}
+  - {fileID: 727343587}
+  - {fileID: 1212049861}
+  distanceClic: 5
 --- !u!1 &364291925
 GameObject:
   m_ObjectHideFlags: 0
@@ -23532,7 +23603,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &462405460
 Animator:
   serializedVersion: 7
@@ -27500,7 +27573,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &545803893
 Animator:
   serializedVersion: 7
@@ -31347,7 +31422,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &621219768
 Animator:
   serializedVersion: 7
@@ -37821,6 +37898,8 @@ GameObject:
   - component: {fileID: 727343584}
   - component: {fileID: 727343586}
   - component: {fileID: 727343585}
+  - component: {fileID: 727343588}
+  - component: {fileID: 727343587}
   m_Layer: 0
   m_Name: Knob003
   m_TagString: Untagged
@@ -37900,6 +37979,43 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 727343583}
   m_Mesh: {fileID: -6922699796842716991, guid: e35379fad6334164186a552d0738df36, type: 3}
+--- !u!114 &727343587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727343583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
+  positionOFF: {x: 0, y: 0, z: 0}
+  positionON: {x: 0, y: 0, z: 0}
+  estON: 0
+  gestionnaire: {fileID: 0}
+--- !u!65 &727343588
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727343583}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.07005891, y: 0.038744647, z: 0.034742318}
+  m_Center: {x: 0, y: 0, z: -0.00279822}
 --- !u!1001 &728052114
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38357,6 +38473,8 @@ GameObject:
   - component: {fileID: 736903674}
   - component: {fileID: 736903676}
   - component: {fileID: 736903675}
+  - component: {fileID: 736903678}
+  - component: {fileID: 736903677}
   m_Layer: 0
   m_Name: Knob
   m_TagString: Untagged
@@ -38436,6 +38554,43 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 736903673}
   m_Mesh: {fileID: -7703621116727195458, guid: e35379fad6334164186a552d0738df36, type: 3}
+--- !u!114 &736903677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 736903673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
+  positionOFF: {x: 0, y: 0, z: 0}
+  positionON: {x: 0, y: 0, z: 0}
+  estON: 0
+  gestionnaire: {fileID: 0}
+--- !u!65 &736903678
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 736903673}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.07005891, y: 0.038744647, z: 0.034742318}
+  m_Center: {x: 0, y: -0.00000011920929, z: -0.0027972662}
 --- !u!1 &737730851
 GameObject:
   m_ObjectHideFlags: 0
@@ -45147,7 +45302,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &871730992
 Animator:
   serializedVersion: 7
@@ -45639,7 +45796,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &884852734
 Animator:
   serializedVersion: 7
@@ -50225,7 +50384,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &986941195
 Animator:
   serializedVersion: 7
@@ -59699,7 +59860,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &1154599614
 Animator:
   serializedVersion: 7
@@ -61433,7 +61596,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &1176074883
 Animator:
   serializedVersion: 7
@@ -63401,6 +63566,8 @@ GameObject:
   - component: {fileID: 1212049858}
   - component: {fileID: 1212049860}
   - component: {fileID: 1212049859}
+  - component: {fileID: 1212049862}
+  - component: {fileID: 1212049861}
   m_Layer: 0
   m_Name: Knob004
   m_TagString: Untagged
@@ -63480,6 +63647,43 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1212049857}
   m_Mesh: {fileID: 4475066344767084929, guid: e35379fad6334164186a552d0738df36, type: 3}
+--- !u!114 &1212049861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212049857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
+  positionOFF: {x: 0, y: 0, z: 0}
+  positionON: {x: 0, y: 0, z: 0}
+  estON: 0
+  gestionnaire: {fileID: 0}
+--- !u!65 &1212049862
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212049857}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.07005891, y: 0.038744647, z: 0.034742318}
+  m_Center: {x: 0, y: 0.00000011920929, z: -0.00279822}
 --- !u!1 &1212678619
 GameObject:
   m_ObjectHideFlags: 0
@@ -77230,7 +77434,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &1425214121
 Animator:
   serializedVersion: 7
@@ -84934,6 +85140,7 @@ GameObject:
   - component: {fileID: 1580784885}
   - component: {fileID: 1580784884}
   - component: {fileID: 1580784888}
+  - component: {fileID: 1580784889}
   m_Layer: 0
   m_Name: Personnage
   m_TagString: Player
@@ -85020,6 +85227,20 @@ MonoBehaviour:
   cameraJoueur: {fileID: 2124563788}
   distanceScan: 10
   messageAnalyseur: {fileID: 0}
+--- !u!114 &1580784889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1580784883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42c7f1d6da26f5f4e9aea4092de63950, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionPanneauElectrique
+  cameraJoueur: {fileID: 2124563788}
+  distanceInteraction: 4
 --- !u!1001 &1581168295
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -88456,7 +88677,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &1638784809
 Animator:
   serializedVersion: 7
@@ -97936,7 +98159,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &1805861177
 Animator:
   serializedVersion: 7
@@ -100720,6 +100945,8 @@ GameObject:
   - component: {fileID: 1856554186}
   - component: {fileID: 1856554188}
   - component: {fileID: 1856554187}
+  - component: {fileID: 1856554190}
+  - component: {fileID: 1856554189}
   m_Layer: 0
   m_Name: Knob002
   m_TagString: Untagged
@@ -100799,6 +101026,43 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1856554185}
   m_Mesh: {fileID: 1204450457760632797, guid: e35379fad6334164186a552d0738df36, type: 3}
+--- !u!114 &1856554189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1856554185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
+  positionOFF: {x: 0, y: 0, z: 0}
+  positionON: {x: 0, y: 0, z: 0}
+  estON: 0
+  gestionnaire: {fileID: 0}
+--- !u!65 &1856554190
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1856554185}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.07005891, y: 0.038744647, z: 0.034742318}
+  m_Center: {x: 0, y: 0, z: -0.00279822}
 --- !u!1 &1856617859
 GameObject:
   m_ObjectHideFlags: 0
@@ -105533,7 +105797,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &1947587421
 Animator:
   serializedVersion: 7
@@ -107034,7 +107300,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &1970939562
 Animator:
   serializedVersion: 7
@@ -108740,7 +109008,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 0
+  repare: 0
   voyant: {fileID: 0}
+  miniJeu: {fileID: 0}
 --- !u!95 &2004651371
 Animator:
   serializedVersion: 7
@@ -118937,7 +119207,7 @@ GameObject:
   - component: {fileID: 6984056988708832729}
   - component: {fileID: 6984056988708832730}
   m_Layer: 0
-  m_Name: PanneauElectrique01
+  m_Name: Defectueux01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -119441,7 +119711,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelElectrique
   defectueux: 1
+  repare: 0
   voyant: {fileID: 6884629301836295352}
+  miniJeu: {fileID: 0}
 --- !u!65 &6984056988708832730
 BoxCollider:
   m_ObjectHideFlags: 0

@@ -12578,8 +12578,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
-  positionOFF: {x: 0, y: 0, z: 0}
-  positionON: {x: 0, y: 0, z: 0}
+  positionOFF: {x: 0.03645783, y: 0.277497, z: -0.3736885}
+  positionON: {x: -0.1038886, y: 0.277497, z: -0.3736885}
   estON: 0
   gestionnaire: {fileID: 0}
 --- !u!65 &279401042
@@ -17185,7 +17185,7 @@ MonoBehaviour:
   defectueux: 1
   repare: 0
   voyant: {fileID: 628392803}
-  miniJeu: {fileID: 0}
+  miniJeu: {fileID: 362747021}
 --- !u!95 &362747018
 Animator:
   serializedVersion: 7
@@ -37991,8 +37991,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
-  positionOFF: {x: 0, y: 0, z: 0}
-  positionON: {x: 0, y: 0, z: 0}
+  positionOFF: {x: 0.03645783, y: 0.277497, z: -0.2212885}
+  positionON: {x: -0.1038886, y: 0.277497, z: -0.2212885}
   estON: 0
   gestionnaire: {fileID: 0}
 --- !u!65 &727343588
@@ -38566,8 +38566,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
-  positionOFF: {x: 0, y: 0, z: 0}
-  positionON: {x: 0, y: 0, z: 0}
+  positionOFF: {x: 0.03645783, y: 0.277497, z: -0.4498885}
+  positionON: {x: -0.1038886, y: 0.277497, z: -0.4498885}
   estON: 0
   gestionnaire: {fileID: 0}
 --- !u!65 &736903678
@@ -63659,8 +63659,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
-  positionOFF: {x: 0, y: 0, z: 0}
-  positionON: {x: 0, y: 0, z: 0}
+  positionOFF: {x: 0.03645783, y: 0.277497, z: -0.1450885}
+  positionON: {x: -0.1038886, y: 0.277497, z: -0.1450885}
   estON: 0
   gestionnaire: {fileID: 0}
 --- !u!65 &1212049862
@@ -101038,8 +101038,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62601364088e8bc4ea79ec8cf0c1332c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interrupteur
-  positionOFF: {x: 0, y: 0, z: 0}
-  positionON: {x: 0, y: 0, z: 0}
+  positionOFF: {x: 0.03645783, y: 0.277497, z: -0.2974885}
+  positionON: {x: -0.1038886, y: 0.277497, z: -0.2974885}
   estON: 0
   gestionnaire: {fileID: 0}
 --- !u!65 &1856554190

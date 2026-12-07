@@ -16,6 +16,9 @@ public class MiniJeuInterrupteurs : MonoBehaviour
     [Header("Mini-jeu")]
     public float distanceClic = 5f;
 
+    [Header("Curseur")]
+public GameObject curseurMiniJeu;
+
     private bool miniJeuActif = false;
 
     private bool[] combinaisonCorrecte =
@@ -35,15 +38,20 @@ public class MiniJeuInterrupteurs : MonoBehaviour
     }
 
     public void Demarrer()
-    {
-        if (panneau == null || panneau.repare)
-            return;
+{
+Cursor.visible = false;
 
-        miniJeuActif = true;
+    if (panneau == null || panneau.repare)
+        return;
 
-        Debug.Log("MINI-JEU DES INTERRUPTEURS COMMENCÉ !");
-        Debug.Log("Vise les interrupteurs et clique pour les changer.");
-    }
+    miniJeuActif = true;
+
+    if (curseurMiniJeu != null)
+        curseurMiniJeu.SetActive(true);
+
+    Debug.Log("MINI-JEU DES INTERRUPTEURS COMMENCÉ !");
+    Debug.Log("Vise les interrupteurs et clique pour les changer.");
+}
 
     private void Update()
     {
@@ -67,9 +75,9 @@ public class MiniJeuInterrupteurs : MonoBehaviour
             return;
         }
 
-        Ray rayon = cameraJoueur.ViewportPointToRay(
-            new Vector3(0.5f, 0.5f, 0f)
-        );
+       Vector2 positionSouris = Mouse.current.position.ReadValue();
+
+Ray rayon = cameraJoueur.ScreenPointToRay(positionSouris);
 
         RaycastHit[] impacts = Physics.RaycastAll(
             rayon,
@@ -115,13 +123,32 @@ public class MiniJeuInterrupteurs : MonoBehaviour
     }
 
     private void ReparationReussie()
+{
+    Cursor.visible = true;
+    miniJeuActif = false;
+
+    if (curseurMiniJeu != null)
+        curseurMiniJeu.SetActive(false);
+
+    Debug.Log("BRAVO ! LE PANNEAU EST RÉPARÉ !");
+
+    panneau.MarquerRepare();
+}
+
+private void MettreAJourCurseur()
+{
+    if (curseurMiniJeu == null)
+        return;
+
+    RectTransform curseur =
+        curseurMiniJeu.GetComponent<RectTransform>();
+
+    if (curseur != null)
     {
-        miniJeuActif = false;
-
-        Debug.Log("BRAVO ! LE PANNEAU EST RÉPARÉ !");
-
-        panneau.MarquerRepare();
+        curseur.position =
+            Mouse.current.position.ReadValue();
     }
+}
 }
 
 

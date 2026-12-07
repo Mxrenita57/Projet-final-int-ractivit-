@@ -20,7 +20,7 @@ public class MiniJeuInterrupteurs : MonoBehaviour
 
     private bool[] combinaisonCorrecte =
     {
-        true, false, true, false, true
+        false, true, false, false, true
     };
 
     private void Start()
@@ -62,16 +62,26 @@ public class MiniJeuInterrupteurs : MonoBehaviour
     private void CliquerInterrupteur()
     {
         if (cameraJoueur == null)
+        {
+            Debug.LogError("Caméra non assignée !");
             return;
+        }
 
         Ray rayon = cameraJoueur.ViewportPointToRay(
             new Vector3(0.5f, 0.5f, 0f)
         );
 
-        RaycastHit impact;
+        RaycastHit[] impacts = Physics.RaycastAll(
+            rayon,
+            distanceClic
+        );
 
-        if (Physics.Raycast(rayon, out impact, distanceClic))
+        Debug.Log("Nombre d'objets détectés : " + impacts.Length);
+
+        foreach (RaycastHit impact in impacts)
         {
+            Debug.Log("Objet détecté : " + impact.collider.name);
+
             Interrupteur interrupteur =
                 impact.collider.GetComponentInParent<Interrupteur>();
 
@@ -80,8 +90,11 @@ public class MiniJeuInterrupteurs : MonoBehaviour
             {
                 interrupteur.ChangerEtat();
                 VerifierCombinaison();
+                return;
             }
         }
+
+        Debug.Log("Aucun interrupteur détecté !");
     }
 
     private void VerifierCombinaison()
@@ -110,3 +123,5 @@ public class MiniJeuInterrupteurs : MonoBehaviour
         panneau.MarquerRepare();
     }
 }
+
+

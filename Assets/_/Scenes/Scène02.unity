@@ -97331,7 +97331,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &805884412
 RectTransform:
   m_ObjectHideFlags: 0
@@ -100091,7 +100091,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &830896613
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -124225,13 +124225,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "DOCUMENT CONFIDENTIEL\n\n\n\nPLAN DE L'ENNEMI\n\nL'h\xF4pital de la ville
-    est la prochaine cible.\n\nUne bombe y a \xE9t\xE9 install\xE9e avec succ\xE8s
-    hier soir \xE0 18h56.\n\nMon associ\xE9 s'assure qu'il n'y a pas d'interruption
-    et se cache dans une ruelle pr\xE8s de l\xE0. Il poss\xE8de les informations
-    n\xE9cessaires pour d\xE9samorcer la bombe.\n\n"
+  m_text: "DOCUMENT CONFIDENTIEL\n\n\n\nPLAN DE L'ENNEMI\n\nLe m\xE9tro est la prochaine
+    cible.\n\nDans la salle de maintenance se trouve un panneau \xE9lectrique dont
+    le syst\xE8me a \xE9t\xE9 pirat\xE9 pour v\xE9rouiller la porte de la salle o\xF9
+    se trouve la deuxi\xE8me bombe.\n\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: cb7aa92f3698fe74682308b0e04353ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -124298,7 +124297,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1045138807
@@ -184004,7 +184003,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Appuyez sur E pour lire
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: cb7aa92f3698fe74682308b0e04353ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -184071,7 +184070,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1525290651
@@ -207992,7 +207991,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Reposer le papier
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: cb7aa92f3698fe74682308b0e04353ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -208059,7 +208058,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1716421020
@@ -211733,10 +211732,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0030e5f8d1fe8fe479ce4f5832c6535f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionPapier
-  interactionPrompt: {fileID: 0}
-  documentPanel: {fileID: 0}
-  questHUD: {fileID: 0}
-  playerController: {fileID: 0}
+  interactionPrompt: {fileID: 1525290648}
+  documentPanel: {fileID: 1211765839}
+  questHUD: {fileID: 805884411}
+  playerController: {fileID: 1789848086}
 --- !u!135 &1745697832
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -211756,7 +211755,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 1.37
+  m_Radius: 2.09
   m_Center: {x: 3.0672653e-10, y: 0.00546583, z: 0.006192661}
 --- !u!114 &1745697833
 MonoBehaviour:
@@ -255516,7 +255515,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "OBJECTIF: Trouver la ruelle o\xF9 se trouve l'associ\xE9 de l'ennemi"
+  m_text: 'OBJECTIF: Trouver la salle de maintenance.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

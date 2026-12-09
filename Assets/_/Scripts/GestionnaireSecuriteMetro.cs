@@ -11,8 +11,12 @@ public class GestionSecuriteMetro : MonoBehaviour
     public Transform porteDroite;
 
     [Header("Paramètres d'ouverture")]
-    public float distanceOuverture = 2.5f;
+    public float distanceOuverture = 4f;
     public float vitesseOuverture = 2f;
+
+    [Header("Son des portes")]
+    public AudioSource sourceAudio;
+    public AudioClip sonOuverture;
 
     private Vector3 positionInitialeGauche;
     private Vector3 positionInitialeDroite;
@@ -47,7 +51,13 @@ public class GestionSecuriteMetro : MonoBehaviour
         if (!portesDeverrouillees && panneauDefectueux.repare)
         {
             portesDeverrouillees = true;
+
             Debug.Log("PANNEAU RÉPARÉ : PORTES DÉVERROUILLÉES !");
+
+            if (sourceAudio != null && sonOuverture != null)
+            {
+                sourceAudio.PlayOneShot(sonOuverture);
+            }
         }
 
         if (portesDeverrouillees)

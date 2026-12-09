@@ -10,6 +10,9 @@ public class InteractionPapier : MonoBehaviour
 
     public FirstPersonController playerController;
 
+    [Header("Porte de maintenance")]
+public PorteMaintenance porteMaintenance;
+
     private bool joueurProche = false;
     private bool documentOuvert = false;
 
@@ -67,6 +70,10 @@ public class InteractionPapier : MonoBehaviour
         Cursor.visible = false;
 
         questHUD.SetActive(true);
+        if (porteMaintenance != null)
+{
+    porteMaintenance.OuvrirPorte();
+}
     }
 }
 

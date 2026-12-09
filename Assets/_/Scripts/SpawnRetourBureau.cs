@@ -1,37 +1,46 @@
-
 using UnityEngine;
 
 public class SpawnRetourBureau : MonoBehaviour
 {
     private void Start()
     {
+        string nomPoint = null;
+
         if (RetourScene1.retourDepuisBureau)
         {
-            GameObject point = GameObject.Find("PointRetourBureau");
+            nomPoint = "PointRetourBureau";
+            RetourScene1.retourDepuisBureau = false;
+        }
+        else if (RetourScene1.retourDepuisToit)
+        {
+            nomPoint = "PointRetourToit";
+            RetourScene1.retourDepuisToit = false;
+        }
 
-            if (point != null)
-            {
-                CharacterController controleur =
-                    GetComponentInChildren<CharacterController>();
+        if (nomPoint == null)
+            return;
 
-                if (controleur != null)
-                    controleur.enabled = false;
+        GameObject point = GameObject.Find(nomPoint);
 
-                transform.position = point.transform.position;
-                transform.rotation = point.transform.rotation;
+        if (point != null)
+        {
+            CharacterController controleur =
+                GetComponentInChildren<CharacterController>();
 
-                if (controleur != null)
-                    controleur.enabled = true;
+            if (controleur != null)
+                controleur.enabled = false;
 
-                RetourScene1.retourDepuisBureau = false;
+            transform.position = point.transform.position;
+            transform.rotation = point.transform.rotation;
 
-                Debug.Log("Joueur replacé devant la porte !");
-            }
-            else
-            {
-                Debug.LogError("PointRetourBureau introuvable !");
-            }
+            if (controleur != null)
+                controleur.enabled = true;
+
+            Debug.Log("Joueur replacé au point : " + nomPoint);
+        }
+        else
+        {
+            Debug.LogError(nomPoint + " introuvable !");
         }
     }
 }
-

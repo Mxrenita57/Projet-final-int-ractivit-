@@ -54320,7 +54320,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &445046039
 RectTransform:
   m_ObjectHideFlags: 0
@@ -97331,7 +97331,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &805884412
 RectTransform:
   m_ObjectHideFlags: 0
@@ -204851,7 +204851,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1745697831}
         m_TargetAssemblyTypeName: InteractionPapier, Assembly-CSharp
         m_MethodName: FermerDocument
         m_Mode: 1
@@ -263468,9 +263468,9 @@ SceneRoots:
   - {fileID: 1867653300}
   - {fileID: 1083173203}
   - {fileID: 1887374816}
+  - {fileID: 830896616}
   - {fileID: 64430454}
   - {fileID: 1745697829}
-  - {fileID: 830896616}
   - {fileID: 1580784887}
   - {fileID: 1078916964}
   - {fileID: 1780530339}

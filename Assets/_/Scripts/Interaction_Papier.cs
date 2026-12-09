@@ -24,13 +24,16 @@ public class InteractionPapier : MonoBehaviour
     }
 
     private void OnTriggerEnter(Collider other)
+{
+    Debug.Log("Objet détecté : " + other.name);
+
+    if (other.transform.root.CompareTag("Player"))
     {
-        if (other.transform.root.CompareTag("Player"))
-        {
-            joueurProche = true;
-            interactionPrompt.SetActive(true);
-        }
+        Debug.Log("JOUEUR DÉTECTÉ !");
+        joueurProche = true;
+        interactionPrompt.SetActive(true);
     }
+}
 
     private void OnTriggerExit(Collider other)
     {

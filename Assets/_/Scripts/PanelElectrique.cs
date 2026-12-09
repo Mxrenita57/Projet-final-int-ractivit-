@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using System.Collections;
 
 public class PanelElectrique : MonoBehaviour
 {
@@ -13,10 +14,16 @@ public class PanelElectrique : MonoBehaviour
     [Header("Mini-jeu de réparation")]
     public MiniJeuInterrupteurs miniJeu;
 
+[Header("Indice de combinaison")]
+public bool panneauIndice = false;
+public string indiceCombinaison;
+public GestionIndicesCombinaison gestionnaireIndices;
+
+    private Coroutine extinctionVoyant;
+
     public void Scanner()
     {
-        if (voyant == null)
-            return;
+        if (voyant == null) return;
 
         voyant.enabled = true;
 
@@ -35,23 +42,34 @@ public class PanelElectrique : MonoBehaviour
             voyant.color = Color.green;
             Debug.Log("Aucune anomalie détectée.");
         }
+
+        if (panneauIndice && gestionnaireIndices != null)
+{
+    gestionnaireIndices.AfficherIndice(indiceCombinaison);
+}
+
+        if (extinctionVoyant != null)
+            StopCoroutine(extinctionVoyant);
+
+        extinctionVoyant = StartCoroutine(EteindreVoyant());
+    }
+
+    private IEnumerator EteindreVoyant()
+    {
+        yield return new WaitForSeconds(4f);
+
+        voyant.enabled = false;
+        extinctionVoyant = null;
     }
 
     public void DemarrerReparation()
     {
-        if (!defectueux || repare)
-            return;
+        if (!defectueux || repare) return;
 
         if (miniJeu != null)
-        {
             miniJeu.Demarrer();
-        }
         else
-        {
-            Debug.LogError(
-                "Aucun mini-jeu assigné à ce panneau !"
-            );
-        }
+            Debug.LogError("Aucun mini-jeu assigné à ce panneau !");
     }
 
     public void MarquerRepare()
@@ -62,11 +80,17 @@ public class PanelElectrique : MonoBehaviour
         {
             voyant.enabled = true;
             voyant.color = Color.green;
+
+            if (extinctionVoyant != null)
+                StopCoroutine(extinctionVoyant);
+
+            extinctionVoyant = StartCoroutine(EteindreVoyant());
         }
 
         Debug.Log("PANNEAU RÉPARÉ AVEC SUCCÈS !");
     }
 }
+
 
 
 

@@ -26,6 +26,9 @@ public class MiniJeuCodeToit : MonoBehaviour
     public float angleOuverture = 90f;
     public float vitesseOuverture = 90f;
 
+    [Header("Récompense")]
+public ArmeJoueur armeJoueur;
+
     private int etapeActuelle = 0;
     private bool combinaisonReussie = false;
 
@@ -98,11 +101,15 @@ Ray rayon = cameraJoueur.ScreenPointToRay(positionSouris);
         etapeActuelle++;
 
         if (etapeActuelle == 4)
-        {
-            combinaisonReussie = true;
-            Debug.Log("COMBINAISON CORRECTE ! PORTE OUVERTE !");
-            StartCoroutine(OuvrirPorte());
-        }
+{
+    combinaisonReussie = true;
+
+    if (armeJoueur != null)
+        armeJoueur.DonnerArme();
+
+    Debug.Log("COMBINAISON CORRECTE ! ARME OBTENUE !");
+    StartCoroutine(OuvrirPorte());
+}
     }
     else
     {

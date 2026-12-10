@@ -18,6 +18,9 @@ public string nomSceneVictoire = "Victoire";
     public GameObject panneauDialogue;
     public TMPro.TMP_Text texteDialogue;
 
+    [Header("Dialogue du boss")]
+public bool estLeBoss = false;
+
     private void Awake()
     {
         flashEnnemi = GetComponent<FlashEnnemi>();
@@ -76,9 +79,18 @@ if (anim != null)
 {
     panneauDialogue.SetActive(true);
 
+    if (estLeBoss)
+{
+    texteDialogue.text =
+        "Tu es trop puissant, arrête ! C'est bon, tu as gagné, " +
+        "et je ne mettrai plus de bombes sur cette ville...";
+}
+else
+{
     texteDialogue.text =
         "Argh... Tu m'as eu! Mais il est déjà trop tard! " +
         "Mon boss avait prévu que quelqu'un tenterait de saboter son plan.";
+}
 }
 
         StartCoroutine(DisparaitreApresDialogue());
@@ -86,6 +98,17 @@ if (anim != null)
 
     private IEnumerator DisparaitreApresDialogue()
 {
+
+    if (estLeBoss)
+{
+    yield return new WaitForSeconds(5f);
+
+    if (panneauDialogue != null)
+        panneauDialogue.SetActive(false);
+
+    SceneManager.LoadScene("Victoire");
+    yield break;
+}
     // Partie 1 : attendre 4 secondes
     yield return new WaitForSeconds(4f);
 

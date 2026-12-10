@@ -5089,8 +5089,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SanteEnnemi
   minuteur: {fileID: 0}
   vieMaximale: 100
+  chargerSceneVictoire: 1
+  nomSceneVictoire: Victoire
   panneauDialogue: {fileID: 1268341045}
   texteDialogue: {fileID: 400870862}
+  estLeBoss: 1
 --- !u!114 &746698958
 MonoBehaviour:
   m_ObjectHideFlags: 0

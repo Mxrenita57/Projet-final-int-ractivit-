@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 using TMPro;
 using System.Collections;
 using StarterAssets;
+using UnityEngine.SceneManagement;
 
 public class MiniJeuBombe2 : MonoBehaviour
 {
@@ -163,14 +164,11 @@ public class MiniJeuBombe2 : MonoBehaviour
     }
 
     private IEnumerator FermerMiniJeu()
-    {
-        yield return new WaitForSeconds(2f);
+{
+    yield return new WaitForSeconds(2f);
 
-        canvasBombe.SetActive(false);
-
-        if (playerController != null)
-            playerController.enabled = true;
-    }
+    SceneManager.LoadScene("Scène03");
+}
 
     public bool EstDesamorcee()
     {

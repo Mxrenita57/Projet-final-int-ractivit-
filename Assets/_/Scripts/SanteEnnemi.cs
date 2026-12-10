@@ -1,12 +1,15 @@
 
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class SanteEnnemi : MonoBehaviour
 {
     public MinuteurBombe minuteur;
     public int vieMaximale = 100;
     private int vieActuelle = 8;
+    public bool chargerSceneVictoire = false;
+public string nomSceneVictoire = "Victoire";
 
     // animation
 
@@ -119,7 +122,12 @@ if (anim != null)
         minuteur.DemarrerMinuteur();
     }
 
-    // Faire disparaître l'ennemi
-    Destroy(gameObject);
+   if (chargerSceneVictoire)
+{
+    SceneManager.LoadScene(nomSceneVictoire);
+    yield break;
+}
+
+Destroy(gameObject);
 }
 }

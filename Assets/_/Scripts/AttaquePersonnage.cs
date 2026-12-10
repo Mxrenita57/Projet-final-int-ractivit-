@@ -6,6 +6,7 @@ public class AttaquePersonnage : MonoBehaviour
     public float porteeAttaque = 2f;
     public int degats = 8;
     public float delaiEntreAttaques = 0.7f;
+    public Animator animatorBaton;
 private float prochaineAttaque = 0f;
 
     void Update()
@@ -20,6 +21,8 @@ private float prochaineAttaque = 0f;
 
     void Attaquer()
     {
+        if (animatorBaton != null)
+    animatorBaton.SetTrigger("Frapper");
         RaycastHit hit;
 
         if (Physics.Raycast(cameraJoueur.transform.position,
@@ -33,5 +36,6 @@ private float prochaineAttaque = 0f;
                 ennemi.RecevoirDegats(degats);
             }
         }
+        
     }
 }

@@ -30,7 +30,7 @@ public class DeclencheurCutscene : MonoBehaviour
     {
         if (cutsceneDeclenchee) return;
 
-        if (other.CompareTag("Player"))
+        if (other.transform.root.CompareTag("Player"))
         {
             cutsceneDeclenchee = true;
             StartCoroutine(JouerCutscene());

@@ -46014,6 +46014,7 @@ MonoBehaviour:
   nomSceneVictoire: Victoire
   panneauDialogue: {fileID: 394710119}
   texteDialogue: {fileID: 1584877031}
+  estLeBoss: 0
 --- !u!114 &1680851901
 MonoBehaviour:
   m_ObjectHideFlags: 0
